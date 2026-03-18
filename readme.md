@@ -27,4 +27,6 @@ The model is evaluated using a dual-metric system:
 2. **Install Dependencies**:
    `pip install -r requirements.txt`
 3. **Dataset**: 
-   Place the `METABRIC_RNA_Mutation.csv` file in the root directory (Note: Dataset not included due to size/licensing).
+   The dataset used in this project is the **METABRIC (Molecular Taxonomy of Breast Cancer International Consortium)** dataset. You can download it here:
+   - [METABRIC on Kaggle](https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-profiles-metabric)
+   - Place the `METABRIC_RNA_Mutation.csv` file inside the root directory before running the notebook.
